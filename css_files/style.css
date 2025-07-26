@@ -1,0 +1,489 @@
+*{
+    font-family: 'Poppins', sans-serif;
+
+}
+:root {
+    --primary-color: #4891ff;
+    --light-color: #f4f4f6;
+    --dark-color: #111;
+}
+body{
+    display: grid;
+    grid-template-columns: 0.5fr  1.5fr  0.5fr;
+    grid-template-rows: auto  auto  auto ;
+    grid-template-areas:". header ." 
+                        ". main ." 
+                        "sections sections sections"
+                        " footer footer footer";
+    font-size: 16px;
+    line-height: 1.5;
+    background: #fff;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    grid-area: header;
+}
+header ul{
+    display: inline-block;
+}
+header ul a li{
+    text-transform: capitalize;
+    font-weight: bold;
+    display: inline-block;
+    list-style: none;
+    margin-left: 5px;
+    font-size: 16px;
+    color: #333;
+    transition: 0.3s;
+    padding: 10px 15px;
+}
+header ul :nth-child(4){
+    background-color: var(--light-color);
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+header ul a li:hover{
+    color: var(--primary-color);
+}
+.main{
+    /* background-color: #4891ff; */
+    background-position: center;
+    position: relative;
+    grid-area: main;
+    height: 650px;
+}
+.part1{
+    font-size: 3rem;
+    font-weight: 600;
+    color: var(--dark-color);
+    line-height: 1.2;
+    margin: 50px  20px 20px 0;
+}
+.part2{
+    margin-bottom: 20px;
+}
+.main button{
+    padding: 13px 20px;
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.5s;
+}
+.main .btn2{
+    background-color: var(--light-color);
+    color: var(--dark-color);
+}
+.main button:hover{
+    cursor: pointer;
+    background-color: #4891ffa8;
+}
+.main .img {
+    position: absolute;
+    margin-top: -120px;
+    z-index: -1;
+    width: 100%;
+}
+.main .img img{
+    width: 100%;
+}
+.sections{
+    display: grid;
+    grid-area: sections;
+    background-color: #000;
+    grid-template-columns: 0.5fr  1.5fr  0.5fr;
+    grid-template-rows: auto  auto  auto ;
+    grid-template-areas: " section1 section1 section1 " "section2 section2 section2" "section3 section3 section3" "section4 section4 section4";
+    justify-content: center;
+}
+.section1{
+    grid-area: section1;
+    display: grid;
+    color: var(--light-color);
+    text-align: center;
+    grid-template-columns: 0.5fr  1.5fr  0.5fr;
+    grid-template-rows: auto  auto  auto ;
+    grid-template-areas: " . textt . " " . img ." " . devbtn .";
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.section1 .text{
+    grid-area: textt;
+    font-size: 2.2rem;
+    line-height: 1.4;
+    font-weight: normal;
+    margin: 40px 0 20px;
+}
+.section1 .img{
+    grid-area: img;
+    margin: 0 auto;
+}
+.img img{
+    width: 91%;
+    margin:0  auto;
+}
+.section1 button{
+    font-size: 17px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 16px 23px;
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.5s;
+}
+.section1 button:hover{
+    background-color: rgba(51, 51, 51, 0.514);
+}
+.section1 .button{
+    grid-area: devbtn;
+}
+.section2{
+    background-color: var(--dark-color);
+    grid-area: section2;
+    display: grid;
+    grid-template-columns: 0.5fr  1.5fr  0.5fr;
+    grid-template-rows: auto  auto  auto ;
+    grid-template-areas: ". text ." ". blocks .";
+}
+.section2 .text{
+    grid-area: text;
+    color: white;
+    font-size: 2.2rem;
+    line-height: 1.4;
+    font-weight: normal;
+    margin: 40px 0 20px;
+    padding-top: 25px;
+}
+.section2 .blocks{
+    grid-area: blocks;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--dark-color);
+    padding-bottom: 40px;
+}
+.section2 .blocks div{
+    margin-top: 20px;
+    margin-right: 10px;
+    padding: 20px;
+    background-color: aqua;
+    border-radius: 15px;
+    height: 250px;
+    background-color:#fff;
+    color: #000;
+    transition: 0.3s;
+    font-size: small;
+}
+.section2 .blocks div:hover{
+    background-color: var(--dark-color);
+    color: var(--light-color);
+}
+.section3{
+    background-color: #fff;
+    grid-area: section3;
+    display: grid;
+    grid-template-columns: 0.5fr  1.5fr  0.5fr;
+    grid-template-rows: auto  auto  auto ;
+    grid-template-areas: " . text ." ". blocks . " " . text2 .";
+}
+.section3 .text{
+    grid-area: text;
+    text-align: center;
+    margin-bottom: 25px;
+
+}
+.section3 .text h1{
+    font-size: 2.2rem;
+    line-height: 1.4;
+    font-weight: normal;
+    margin: 40px 0 20px;
+}
+.section3 .text p{
+    font-size: 1.2rem;
+    line-height: 1.4;
+    font-weight: normal;
+    margin: 20px 0 10px;
+}
+.section3 .blocks{
+    display: flex;
+    justify-content: center;
+    /* margin: 20px auto 5px auto; */
+    margin-top: 20px;
+    margin-bottom: 5px;
+    grid-area: blocks;
+
+}
+.section3 .blocks div{
+    padding: 20px 15px;
+    background-color: #eee;
+    border-radius: 10px;
+    margin-right: 30px;
+    width: 30%;
+}
+.section3 .blocks span{
+    font-size: 1.9rem;
+
+}
+.section3 .blocks h2{
+    font-size: 2.2rem;
+    line-height: 1.4;
+    font-weight: normal;
+    margin: 40px 0 20px;
+
+}
+.section3 .blocks button{
+    font-size: 17px;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    padding: 16px 23px;
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.5s;
+}
+.section3 .blocks .block2{
+    background-color: #000;
+    color: #eee;
+}
+.section3 .text2{
+    grid-area: text2;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.section3 button:hover{
+    background-color: rgba(51, 51, 51, 0.514);
+}
+.section4{
+    background-color: var(--light-color);
+    grid-area: section4;
+    display: grid;
+    grid-template-columns: 0.5fr  1.5fr  0.5fr;
+    grid-template-rows: auto  auto  auto ;
+    grid-template-areas: ". text4 ." ". box ." ". qes .";
+}
+.section4 .text4{
+    grid-area: text4;
+    font-size: 2.2rem;
+    line-height: 1.4;
+    font-weight: normal;
+    margin: 40px 0 20px;
+    text-align: center;
+}
+.section4 .box{
+    grid-area: box;
+    /* max-width: 500px; */
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ddd;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.section4 .box div{
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.section4 .box div:hover{
+    color: blue;
+}
+.section4 .box :first-child{
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
+.section4 .qes{
+    width: 70%;
+    cursor: pointer;
+    grid-area: qes;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    font-weight: normal;
+    margin: 20px auto 10px auto;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.section4 .qes p{
+    margin: 25px auto 50px auto;
+    transition: 0.3s;
+}
+.section4 .qes p{
+    display: inline-block;
+    color: #333;
+}
+
+.section4 .qes .test{
+    font-size: 1rem;
+    line-height: 1.4;
+    font-weight: normal;
+    margin: 10px 0 10px;
+    transition: 0.3s;
+    display: none;
+}
+.section4 .qes:active.test{
+    color: #333;
+    display: inline-block;
+}
+footer{
+    margin-top: 20px;
+    display: grid;
+    background-color: #000;
+    grid-template-columns:0.5fr  1.5fr  0.5fr;
+    grid-template-rows: auto  auto  auto ;
+    grid-template-areas: ". cont ." ;
+    justify-content: center;
+    grid-area: footer;
+    background-color: black;
+}
+.contain{
+    grid-area: cont;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: #1e88b9; */
+    margin: auto;
+    padding: 40px;
+    text-align: center;
+    padding-bottom: 65px;
+}
+footer .contain .partion1 .logo img{
+    padding-right: 62%;
+    margin-bottom: 20px;
+    /* padding-bottom: 20px; */
+}
+ footer .contain .form{
+    text-align: left;
+
+    border-radius: 10px;
+    padding: 20px;
+    background-color: white;
+}
+footer .contain .form h4{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+footer .contain .form p{
+    text-align: left;
+        font-size: 0.9rem;
+        line-height: 1.4;
+        font-weight: normal;
+        margin: 10px 0 25px;
+
+}
+footer .contain .form input{
+    padding: 10px;
+    border-radius: 5px;
+    color: #333;
+    width: 95%;
+    text-align: left;
+    margin-bottom: 20px;
+}
+footer .contain .form button{
+    display: inline-block;
+    padding: 13px 20px;
+    background: var(--primary-color);
+    color: var(--light-color);
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.5s;
+}
+footer .contain .form button:hover{
+    background-color: #4891ff9a;
+}
+footer .contain .ul1{
+    display: inline;
+    margin-left: 15px;
+    margin-bottom: 15px;
+    padding-top: 10%;
+
+}
+.first{
+    color: #fff;
+    font-weight: 600;
+}
+footer .contain .ul1 li{
+    list-style: none;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+footer .contain .ul1 li a{
+    text-decoration: none;
+    color: #838383;
+    transition: 0.3s;
+}
+    footer .contain .ul1 li a:hover{
+        color: #fff;
+    }
+footer .contain .ul2{
+    display: inline;
+    margin-left: 40px;
+    margin-bottom: 15px;
+    padding-top: 10%;
+}
+.first2{
+    color: #fff;
+    font-weight: 600;
+
+}
+footer .contain .ul2 li{
+    list-style: none;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+footer .contain .ul2 li a{
+    text-decoration: none;
+    color: #838383;
+    transition: 0.3s;
+}
+    footer .contain .ul2 li a:hover{
+        color: #fff;
+    }
+footer .contain .ul3{
+    display: inline;
+    margin-left: 40px;
+    margin-bottom: 15px;
+    padding-top: 10%;
+}
+.first3{
+    color: #fff;
+    font-weight: 600;
+
+}
+footer .contain .ul3 li{
+    list-style: none;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+footer .contain .ul3 li a{
+    text-decoration: none;
+    color: #838383;
+    transition: 0.3s;
+}
+    footer .contain .ul3 li a:hover{
+        color: #fff;
+    }
